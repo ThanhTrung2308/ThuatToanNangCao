@@ -1,0 +1,52 @@
+Demo: baseline vs. hash+bounded (k=2)
+============================================================
+
+Input:   recieve
+Correct: receive
+  baseline top-3     : [('believe', 2), ('recede', 2), ('receive', 2)]
+  hash+bounded top-3 : [('believe', 2), ('recede', 2), ('receive', 2)]
+
+Input:   beleive
+Correct: believe
+  baseline top-3     : [('belie', 2), ('believe', 2), ('belike', 2)]
+  hash+bounded top-3 : [('belie', 2), ('believe', 2), ('belike', 2)]
+
+Input:   occured
+Correct: occurred
+  baseline top-3     : [('occurred', 1), ('occurred', 1), ('scoured', 2)]
+  hash+bounded top-3 : [('occurred', 1), ('scoured', 2), ('secured', 2)]
+
+Input:   seperete
+Correct: separate
+  baseline top-3     : [('separate', 2), ('everette', 3), ('referee', 3)]
+  hash+bounded top-3 : [('separate', 2)]
+
+Input:   accomodate
+Correct: accommodate
+  baseline top-3     : [('accommodate', 1), ('accomplice', 4), ('apocopate', 4)]
+  hash+bounded top-3 : [('accommodate', 1)]
+
+Input:   definately
+Correct: definitely
+  baseline top-3     : [('definitely', 1), ('delicately', 2), ('defiantly', 3)]
+  hash+bounded top-3 : [('definitely', 1), ('delicately', 2)]
+
+Input:   enviroment
+Correct: environment
+  baseline top-3     : [('environment', 1), ('environmental', 3), ('enlargement', 4)]
+  hash+bounded top-3 : [('environment', 1)]
+
+Input:   goverment
+Correct: government
+  baseline top-3     : [('government', 1), ('movement', 2), ('deferment', 3)]
+  hash+bounded top-3 : [('government', 1), ('movement', 2)]
+
+Input:   independant
+Correct: independent
+  baseline top-3     : [('independent', 1), ('independent', 1), ('independents', 2)]
+  hash+bounded top-3 : [('independent', 1), ('independents', 2)]
+
+Input:   mispell
+Correct: misspell
+  baseline top-3     : [('misspell', 1), ('misspelt', 2), ('spell', 2)]
+  hash+bounded top-3 : [('misspell', 1), ('misspelt', 2), ('spell', 2)]

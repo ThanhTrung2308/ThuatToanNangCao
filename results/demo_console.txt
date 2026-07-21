@@ -1,0 +1,30 @@
+==============================================================
+  DEMO — SỬA LỖI CHÍNH TẢ BẰNG EDIT DISTANCE (Đề tài 9)
+==============================================================
+  Từ điển : ../data/large_dict.txt
+  Số từ   : 130,792   (nạp trong 0.06s)
+  Chỉ mục : QGramIndex q=2   (xây trong 0.38s)
+  Ngưỡng  : k = 2,  top-3
+--------------------------------------------------------------
+  ✗  'recieve' KHÔNG có trong từ điển. Đang tìm gợi ý...
+
+  ── (A) Baseline DP (quét toàn bộ 130,792 từ) — 1155.16 ms ──
+  1. relieve               edit distance = 1
+  2. believe               edit distance = 2
+  3. recede                edit distance = 2
+
+  ── (B) Hash + Bounded DP (chỉ chạy DP trên ứng viên) — 56.83 ms ──
+  1. relieve               edit distance = 1
+  2. believe               edit distance = 2
+  3. recede                edit distance = 2
+
+  ⚡ Tăng tốc: (B) nhanh hơn (A) khoảng 20.3 lần
+  ✗  'seperete' KHÔNG có trong từ điển. Đang tìm gợi ý...
+
+  ── (A) Baseline DP (quét toàn bộ 130,792 từ) — 1236.53 ms ──
+  1. secrete               edit distance = 2
+  2. separate              edit distance = 2
+  3. deplete               edit distance = 3
+
+  ── (B) Hash + Bounded DP (chỉ chạy DP trên ứng viên) — 101.78 ms ──
+  1. secrete               edit distance = 2

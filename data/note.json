@@ -1,0 +1,5 @@
+{
+  "misspellings": 30,
+  "wordlist_size": 105,
+  "note": "Dùng misspellings.csv để thử nghiệm độ chính xác, wordlist để mô phỏng từ điển lớn. Học viên có thể thay bằng /usr/share/dict/words (~100k từ) trên Linux để thấy sự khác biệt tốc độ."
+}
